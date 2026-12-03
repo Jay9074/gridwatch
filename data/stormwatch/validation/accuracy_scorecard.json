@@ -1,5 +1,5 @@
 {
-  "total_predictions_validated": 2550,
+  "total_predictions_validated": 2569,
   "ci_hit_rate": 0.0,
   "major_accuracy": 31.5,
   "critical_accuracy": 99.9,
@@ -12,16 +12,16 @@
       "median_error": null
     },
     "MODERATE": {
-      "n": 2148,
-      "major_accuracy": 32.6,
+      "n": 2157,
+      "major_accuracy": 32.5,
       "median_error": 100.0
     },
     "MINOR": {
-      "n": 402,
-      "major_accuracy": 25.1,
+      "n": 412,
+      "major_accuracy": 26.2,
       "median_error": 100.0
     }
   },
-  "validated_through": "2026-10-02",
-  "last_updated": "2026-12-01T03:07:01.824976"
+  "validated_through": "2026-10-04",
+  "last_updated": "2026-12-03T17:02:30.027636"
 }

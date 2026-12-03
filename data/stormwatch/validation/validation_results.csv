@@ -2549,3 +2549,22 @@ Androscoggin_Maine_2026092623,Androscoggin,Maine,MINOR,2026-09-26 23:00:00+00:00
 Montgomery_PA_2026092723,Montgomery,PA,MINOR,2026-09-27 23:00:00+00:00,200,0,False,False,False,True,False,False,True,100
 Chester_PA_2026092800,Chester,PA,MINOR,2026-09-28 00:00:00+00:00,200,0,False,False,False,True,False,False,True,100
 Chittenden_Vermont_2026092818,Chittenden,Vermont,MINOR,2026-09-28 18:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Kennebec_Maine_2026100221,Kennebec,Maine,MINOR,2026-10-02 21:00:00+00:00,1165,0,False,True,False,False,False,False,True,100
+Penobscot_Maine_2026100221,Penobscot,Maine,MINOR,2026-10-02 21:00:00+00:00,830,0,False,False,False,True,False,False,True,100
+Allegheny_PA_2026100217,Allegheny,PA,MINOR,2026-10-02 17:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Allegheny_PA_2026100215,Allegheny,PA,MINOR,2026-10-02 15:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Hartford_Connecticut_2026100221,Hartford,Connecticut,MODERATE,2026-10-02 21:00:00+00:00,4137,0,False,True,False,False,False,False,True,100
+Suffolk_New_York_2026100221,Suffolk,New York,MODERATE,2026-10-02 21:00:00+00:00,3766,0,False,True,False,False,False,False,True,100
+Providence_Rhode_Island_2026100223,Providence,Rhode Island,MODERATE,2026-10-02 23:00:00+00:00,3093,0,False,True,False,False,False,False,True,100
+Westchester_New_York_2026100221,Westchester,New York,MODERATE,2026-10-02 21:00:00+00:00,3020,0,False,True,False,False,False,False,True,100
+New_Haven_Connecticut_2026100221,New Haven,Connecticut,MODERATE,2026-10-02 21:00:00+00:00,2184,0,False,True,False,False,False,False,True,100
+Essex_New_Jersey_2026100221,Essex,New Jersey,MODERATE,2026-10-02 21:00:00+00:00,1529,0,False,True,False,False,False,False,True,100
+Erie_New_York_2026100206,Erie,New York,MINOR,2026-10-02 06:00:00+00:00,1902,0,False,True,False,False,False,False,True,100
+Penobscot_Maine_2026100218,Penobscot,Maine,MINOR,2026-10-02 18:00:00+00:00,995,0,False,False,False,True,False,False,True,100
+Chittenden_Vermont_2026100211,Chittenden,Vermont,MINOR,2026-10-02 11:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Allegheny_PA_2026100216,Allegheny,PA,MINOR,2026-10-02 16:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Nassau_New_York_2026100221,Nassau,New York,MODERATE,2026-10-02 21:00:00+00:00,2837,0,False,True,False,False,False,False,True,100
+Bergen_New_Jersey_2026100221,Bergen,New Jersey,MODERATE,2026-10-02 21:00:00+00:00,2518,0,False,True,False,False,False,False,True,100
+Fairfield_Connecticut_2026100221,Fairfield,Connecticut,MODERATE,2026-10-02 21:00:00+00:00,1381,0,False,True,False,False,False,False,True,100
+Erie_New_York_2026100211,Erie,New York,MINOR,2026-10-02 11:00:00+00:00,1936,0,False,True,False,False,False,False,True,100
+Chittenden_Vermont_2026100212,Chittenden,Vermont,MINOR,2026-10-02 12:00:00+00:00,200,0,False,False,False,True,False,False,True,100
