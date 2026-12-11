@@ -2578,8 +2578,11 @@ Fairfield_Connecticut_2026100420,Fairfield,Connecticut,MINOR,2026-10-04 20:00:00
 Essex_New_Jersey_2026100418,Essex,New Jersey,MINOR,2026-10-04 18:00:00+00:00,1581,0,False,True,False,False,False,False,True,100
 Erie_New_York_2026100801,Erie,New York,MODERATE,2026-10-08 01:00:00+00:00,2225,0,False,True,False,False,False,False,True,100
 Allegheny_PA_2026101100,Allegheny,PA,MINOR,2026-10-11 00:00:00+00:00,1620,0,False,True,False,False,False,False,True,100
+York_Maine_2026101200,York,Maine,MINOR,2026-10-12 00:00:00+00:00,2056,0,False,True,False,False,False,False,True,100
+Kennebec_Maine_2026101203,Kennebec,Maine,MINOR,2026-10-12 03:00:00+00:00,1165,0,False,True,False,False,False,False,True,100
 Rockingham_NH_2026101122,Rockingham,NH,MINOR,2026-10-11 22:00:00+00:00,871,0,False,False,False,True,False,False,True,100
 Hillsborough_NH_2026101121,Hillsborough,NH,MINOR,2026-10-11 21:00:00+00:00,822,0,False,False,False,True,False,False,True,100
+Androscoggin_Maine_2026101202,Androscoggin,Maine,MINOR,2026-10-12 02:00:00+00:00,200,0,False,False,False,True,False,False,True,100
 Bergen_New_Jersey_2026101112,Bergen,New Jersey,MINOR,2026-10-11 12:00:00+00:00,4882,0,False,True,False,False,False,False,True,100
 Suffolk_New_York_2026101112,Suffolk,New York,MINOR,2026-10-11 12:00:00+00:00,4775,0,False,True,False,False,False,False,True,100
 Providence_Rhode_Island_2026101120,Providence,Rhode Island,MINOR,2026-10-11 20:00:00+00:00,4044,0,False,True,False,False,False,False,True,100
@@ -2595,29 +2598,63 @@ Westchester_New_York_2026101112,Westchester,New York,MINOR,2026-10-11 12:00:00+0
 Erie_New_York_2026101112,Erie,New York,MINOR,2026-10-11 12:00:00+00:00,2960,0,False,True,False,False,False,False,True,100
 Suffolk_Massachusetts_2026101121,Suffolk,Massachusetts,MINOR,2026-10-11 21:00:00+00:00,1958,0,False,True,False,False,False,False,True,100
 Kennebec_Maine_2026100812,Kennebec,Maine,MINOR,2026-10-08 12:00:00+00:00,1165,0,False,True,False,False,False,False,True,100
+Cumberland_Maine_2026101201,Cumberland,Maine,MINOR,2026-10-12 01:00:00+00:00,1126,0,False,True,False,False,False,False,True,100
 Penobscot_Maine_2026100814,Penobscot,Maine,MINOR,2026-10-08 14:00:00+00:00,995,0,False,False,False,True,False,False,True,100
 Chittenden_Vermont_2026100806,Chittenden,Vermont,MINOR,2026-10-08 06:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Chittenden_Vermont_2026101200,Chittenden,Vermont,MINOR,2026-10-12 00:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Ocean_New_Jersey_2026101200,Ocean,New Jersey,MINOR,2026-10-12 00:00:00+00:00,7513,0,False,True,False,False,False,False,True,100
+Monmouth_New_Jersey_2026101200,Monmouth,New Jersey,MINOR,2026-10-12 00:00:00+00:00,6050,0,False,True,False,False,False,False,True,100
 Allegheny_PA_2026101112,Allegheny,PA,MODERATE,2026-10-11 12:00:00+00:00,1272,0,False,True,False,False,False,False,True,100
 Chester_PA_2026101118,Chester,PA,MODERATE,2026-10-11 18:00:00+00:00,1272,0,False,True,False,False,False,False,True,100
 Montgomery_PA_2026101118,Montgomery,PA,MODERATE,2026-10-11 18:00:00+00:00,1272,0,False,True,False,False,False,False,True,100
 Philadelphia_PA_2026101118,Philadelphia,PA,MODERATE,2026-10-11 18:00:00+00:00,1272,0,False,True,False,False,False,False,True,100
 Bucks_PA_2026101118,Bucks,PA,MINOR,2026-10-11 18:00:00+00:00,1261,0,False,True,False,False,False,False,True,100
 Chittenden_Vermont_2026100815,Chittenden,Vermont,MODERATE,2026-10-08 15:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Worcester_Massachusetts_2026101203,Worcester,Massachusetts,MINOR,2026-10-12 03:00:00+00:00,5994,0,False,True,False,False,False,False,True,100
+Middlesex_Massachusetts_2026101205,Middlesex,Massachusetts,MINOR,2026-10-12 05:00:00+00:00,4554,0,False,True,False,False,False,False,True,100
+Suffolk_New_York_2026101200,Suffolk,New York,MINOR,2026-10-12 00:00:00+00:00,4378,0,False,True,False,False,False,False,True,100
+Essex_Massachusetts_2026101207,Essex,Massachusetts,MINOR,2026-10-12 07:00:00+00:00,4273,0,False,True,False,False,False,False,True,100
+Middlesex_New_Jersey_2026101200,Middlesex,New Jersey,MINOR,2026-10-12 00:00:00+00:00,3654,0,False,True,False,False,False,False,True,100
+Nassau_New_York_2026101200,Nassau,New York,MINOR,2026-10-12 00:00:00+00:00,3258,0,False,True,False,False,False,False,True,100
+New_Haven_Connecticut_2026101200,New Haven,Connecticut,MINOR,2026-10-12 00:00:00+00:00,2956,0,False,True,False,False,False,False,True,100
+Bergen_New_Jersey_2026101200,Bergen,New Jersey,MINOR,2026-10-12 00:00:00+00:00,2925,0,False,True,False,False,False,False,True,100
+Westchester_New_York_2026101200,Westchester,New York,MINOR,2026-10-12 00:00:00+00:00,2766,0,False,True,False,False,False,False,True,100
+Hartford_Connecticut_2026101202,Hartford,Connecticut,MINOR,2026-10-12 02:00:00+00:00,2630,0,False,True,False,False,False,False,True,100
+Essex_New_Jersey_2026101200,Essex,New Jersey,MINOR,2026-10-12 00:00:00+00:00,2418,0,False,True,False,False,False,False,True,100
+Fairfield_Connecticut_2026101200,Fairfield,Connecticut,MINOR,2026-10-12 00:00:00+00:00,2275,0,False,True,False,False,False,False,True,100
+Providence_Rhode_Island_2026101203,Providence,Rhode Island,MINOR,2026-10-12 03:00:00+00:00,2012,0,False,True,False,False,False,False,True,100
 Erie_New_York_2026101118,Erie,New York,MINOR,2026-10-11 18:00:00+00:00,1920,0,False,True,False,False,False,False,True,100
+Suffolk_Massachusetts_2026101205,Suffolk,Massachusetts,MINOR,2026-10-12 05:00:00+00:00,1315,0,False,True,False,False,False,False,True,100
 Penobscot_Maine_2026100812,Penobscot,Maine,MINOR,2026-10-08 12:00:00+00:00,995,0,False,False,False,True,False,False,True,100
+Hillsborough_NH_2026101208,Hillsborough,NH,MINOR,2026-10-12 08:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Rockingham_NH_2026101209,Rockingham,NH,MINOR,2026-10-12 09:00:00+00:00,200,0,False,False,False,True,False,False,True,100
 Ocean_New_Jersey_2026101112,Ocean,New Jersey,MINOR,2026-10-11 12:00:00+00:00,7371,0,False,True,False,False,False,False,True,100
 Monmouth_New_Jersey_2026101112,Monmouth,New Jersey,MINOR,2026-10-11 12:00:00+00:00,6368,0,False,True,False,False,False,False,True,100
 Chester_PA_2026101112,Chester,PA,MINOR,2026-10-11 12:00:00+00:00,1261,0,False,True,False,False,False,False,True,100
 Montgomery_PA_2026101112,Montgomery,PA,MINOR,2026-10-11 12:00:00+00:00,1261,0,False,True,False,False,False,False,True,100
 Philadelphia_PA_2026101112,Philadelphia,PA,MINOR,2026-10-11 12:00:00+00:00,1261,0,False,True,False,False,False,False,True,100
 Allegheny_PA_2026101108,Allegheny,PA,MODERATE,2026-10-11 08:00:00+00:00,1167,0,False,True,False,False,False,False,True,100
+Philadelphia_PA_2026101212,Philadelphia,PA,MODERATE,2026-10-12 12:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Worcester_Massachusetts_2026101200,Worcester,Massachusetts,MINOR,2026-10-12 00:00:00+00:00,8119,0,False,True,False,False,False,False,True,100
 Suffolk_New_York_2026101118,Suffolk,New York,MINOR,2026-10-11 18:00:00+00:00,6753,0,False,True,False,False,False,False,True,100
+Middlesex_Massachusetts_2026101201,Middlesex,Massachusetts,MINOR,2026-10-12 01:00:00+00:00,6192,0,False,True,False,False,False,False,True,100
+Essex_Massachusetts_2026101201,Essex,Massachusetts,MINOR,2026-10-12 01:00:00+00:00,5604,0,False,True,False,False,False,False,True,100
 Nassau_New_York_2026101118,Nassau,New York,MINOR,2026-10-11 18:00:00+00:00,5524,0,False,True,False,False,False,False,True,100
 Bergen_New_Jersey_2026101118,Bergen,New Jersey,MINOR,2026-10-11 18:00:00+00:00,4882,0,False,True,False,False,False,False,True,100
 New_Haven_Connecticut_2026101118,New Haven,Connecticut,MINOR,2026-10-11 18:00:00+00:00,4570,0,False,True,False,False,False,False,True,100
 Middlesex_New_Jersey_2026101112,Middlesex,New Jersey,MINOR,2026-10-11 12:00:00+00:00,4071,0,False,True,False,False,False,False,True,100
 Fairfield_Connecticut_2026101118,Fairfield,Connecticut,MINOR,2026-10-11 18:00:00+00:00,3981,0,False,True,False,False,False,False,True,100
 Westchester_New_York_2026101118,Westchester,New York,MINOR,2026-10-11 18:00:00+00:00,3838,0,False,True,False,False,False,False,True,100
+Providence_Rhode_Island_2026101200,Providence,Rhode Island,MINOR,2026-10-12 00:00:00+00:00,3615,0,False,True,False,False,False,False,True,100
 Erie_New_York_2026101111,Erie,New York,MINOR,2026-10-11 11:00:00+00:00,3031,0,False,True,False,False,False,False,True,100
 Essex_New_Jersey_2026101112,Essex,New Jersey,MINOR,2026-10-11 12:00:00+00:00,2729,0,False,True,False,False,False,False,True,100
+Hartford_Connecticut_2026101200,Hartford,Connecticut,MINOR,2026-10-12 00:00:00+00:00,2630,0,False,True,False,False,False,False,True,100
+Suffolk_Massachusetts_2026101201,Suffolk,Massachusetts,MINOR,2026-10-12 01:00:00+00:00,1815,0,False,True,False,False,False,False,True,100
+York_Maine_2026101202,York,Maine,MINOR,2026-10-12 02:00:00+00:00,1463,0,False,True,False,False,False,False,True,100
 Bucks_PA_2026101112,Bucks,PA,MINOR,2026-10-11 12:00:00+00:00,1261,0,False,True,False,False,False,False,True,100
+Kennebec_Maine_2026101208,Kennebec,Maine,MINOR,2026-10-12 08:00:00+00:00,1165,0,False,True,False,False,False,False,True,100
+Cumberland_Maine_2026101203,Cumberland,Maine,MINOR,2026-10-12 03:00:00+00:00,1126,0,False,True,False,False,False,False,True,100
+Rockingham_NH_2026101201,Rockingham,NH,MINOR,2026-10-12 01:00:00+00:00,871,0,False,False,False,True,False,False,True,100
+Hillsborough_NH_2026101201,Hillsborough,NH,MINOR,2026-10-12 01:00:00+00:00,822,0,False,False,False,True,False,False,True,100
+Chittenden_Vermont_2026101203,Chittenden,Vermont,MINOR,2026-10-12 03:00:00+00:00,200,0,False,False,False,True,False,False,True,100
+Androscoggin_Maine_2026101207,Androscoggin,Maine,MINOR,2026-10-12 07:00:00+00:00,200,0,False,False,False,True,False,False,True,100
