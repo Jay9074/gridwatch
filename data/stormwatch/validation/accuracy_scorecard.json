@@ -1,5 +1,5 @@
 {
-  "total_predictions_validated": 2823,
+  "total_predictions_validated": 2838,
   "ci_hit_rate": 0.0,
   "major_accuracy": 31.0,
   "critical_accuracy": 99.8,
@@ -17,11 +17,11 @@
       "median_error": 100.0
     },
     "MINOR": {
-      "n": 613,
-      "major_accuracy": 25.3,
+      "n": 628,
+      "major_accuracy": 25.5,
       "median_error": 100.0
     }
   },
-  "validated_through": "2026-10-17",
-  "last_updated": "2026-12-16T22:37:32.198882"
+  "validated_through": "2026-10-18",
+  "last_updated": "2026-12-17T02:18:04.597329"
 }
