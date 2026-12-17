@@ -136,3 +136,4 @@
 2026-12-11T12:14:03.279790 | OK | forecasts=4680 storms=30 predictions=30 | all_steps_ok
 2026-12-16T17:37:34.534149 | OK | forecasts=4524 storms=38 predictions=38 | all_steps_ok
 2026-12-16T21:18:07.735429 | OK | forecasts=4680 storms=9 predictions=9 | all_steps_ok
+2026-12-17T10:41:24.443892 | OK | forecasts=4680 storms=21 predictions=21 | all_steps_ok
